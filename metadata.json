@@ -1,0 +1,6 @@
+{
+  "name": "High Publicity",
+  "description": "Sitio web oficial y plataforma interactiva de High Publicity, agencia de marketing digital integral en Cusco. Ofrece diseño de identidad de marca, manejo de redes, contenido audiovisual dinámico y un generador inteligente de briefs para emprendedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
